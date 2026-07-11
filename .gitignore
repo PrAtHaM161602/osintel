@@ -1,0 +1,5 @@
+node_modules/
+proxy/node_modules/
+.env
+proxy/.env
+.DS_Store
